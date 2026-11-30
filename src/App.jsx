@@ -13,13 +13,6 @@ function setseed() {
   return s
 }
 
-function graycase(numbers) {
-    let g = localStorage.getItem("graycases")
-    if (g === null) {
-	JSON.stringify({numbers, true})
-    }
-}
-
   function App() {
     const rectangles = []
     const seed = setseed()

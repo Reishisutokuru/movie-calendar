@@ -21,7 +21,7 @@
   color-scheme: light dark;
   color: var(--text);
   background: var(--bg);
-  background-image: url('./src/images/kirby.jpeg');
+  background-image: url('/src/images/kirby.jpeg');
   background-size:contain;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
